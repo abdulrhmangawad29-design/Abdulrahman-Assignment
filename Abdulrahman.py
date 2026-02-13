@@ -1,0 +1,1 @@
+print("Abdulrahman is studying in a course about how to learn IT")
